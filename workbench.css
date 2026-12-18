@@ -114,8 +114,32 @@ canvas { position: absolute; inset: 2%; width: 96%; height: 96%; border-radius: 
 }
 .scale { bottom: 10%; border-bottom: 3px solid white; padding: 4px 0; white-space: nowrap; }
 .zoom { bottom: 12%; right: 14%; background: #151718; border-radius: 50%; font-size: 1.35rem; width: 1.55em; line-height: 1.5em; border: 1px solid var(--gold); }
-.readout { padding: .58em 1em; font-size: .92rem; }
-.readout i::after { content: '·'; margin: 0 .6em; color: var(--gold); }
+.readout { position: relative; display: flex; align-items: center; font-size: .92rem; }
+.readout i::after { content: '·'; color: var(--gold); }
+.reading button {
+  min-height: 44px;
+  padding: .58em .85em;
+  white-space: nowrap;
+  cursor: help;
+  text-decoration: underline dotted var(--gold);
+  text-underline-offset: .26em;
+}
+.reading.open button { color: var(--gold); }
+.reading [role=tooltip] {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(18rem, 90vw);
+  padding: .85em 1em;
+  border: 1px solid var(--rule);
+  border-radius: .5rem;
+  background: var(--metal);
+  box-shadow: var(--rim);
+}
+.reading.open [role=tooltip] { display: block; }
+.reading strong { display: block; color: var(--gold); margin-bottom: .25em; }
 @media (max-width: 850px), (max-aspect-ratio: 10/11) {
   #scene.bench { background-position: 30% top; background-attachment: fixed; }
   #scene.bench { scroll-padding-bottom: 5rem; }

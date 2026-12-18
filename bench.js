@@ -39,7 +39,7 @@ const Bench = (() => {
     return [
       m.name, m.porosity === 0 ? 'No pores. The powder fused into solid glass.'
         : m.damage > 0.18 ? 'Large cavities. Some bubbles merged before the glass cooled.'
-        : 'Gas pockets take up ' + Math.round(100 * m.porosity) + '% of the volume. Can the walls carry a load?',
+        : 'Gas pockets take up ' + Readout.porePercent(m) + '% of the volume. Can the walls carry a load?',
       m.tested ? Glass.explain(m.recipe, m) : 'Run a heat test to check this batch.'
     ];
   }
@@ -51,7 +51,7 @@ const Bench = (() => {
         <span class="scale" style="width:${12.5 * zoom}%">1 mm</span>
         <span class="zoom">${zoom === 1 ? '+' : '−'}</span>
       </button>
-      <div class="readout">${m.density} kg/m³ <i></i> ${(m.porosity * 100).toFixed(1)}% pores</div>
+      ${Readout.render(m)}
     </section>`;
   }
 
