@@ -1,13 +1,13 @@
 const Story = (() => {
   const entries = {
-    start: ['Under the Ice',
+    start: ['Bore 7',
       'I survived the crash. The heater is keeping my cabin warm, but I had to switch off the radio.',
-      'The survey crew vanished twenty years ago. Maybe their station holds a clue.'],
+      'Twenty years ago, a crew drilled here looking for an ocean beneath the ice. They never came back.'],
     ship: ['The lander',
       'Ice tore through the outer insulation. With a temporary patch, the heater draws every watt I have.',
       'The cabin lab still works. I can recycle the broken windows in the salvage kiln.'],
     dish: ['The silent dish',
-      'The dish hasn’t moved in years. A cable leaves the mast and disappears down a borehole.',
+      'Six drill holes are capped. At the seventh, a cable runs from the antenna down into the ice.',
       'A faded brass plate reads “Bore 7 · Ice survey”.'],
     wall: ['Under the siding',
       'A tile came loose. It weighs almost nothing. The scanner says it’s mostly the same glass as my broken windows.',
@@ -23,7 +23,7 @@ const Story = (() => {
           <i></i><span>${name}</span></button>`).join('')}
       </div>
       <article class="opening">
-        <span class="kicker">Night one &nbsp; / &nbsp; The survey station</span>
+        <span class="kicker">Night one &nbsp; / &nbsp; Under the Ice</span>
         <h1>${heading}</h1>
         <p>${text}</p><p>${detail}</p>
         ${entry === 'wall' ? `<button class="primary" data-action="collect">Take tile to lab ${icon('arrow')}</button>`

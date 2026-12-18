@@ -1,6 +1,10 @@
-# Under the Ice
+# Bore 7
 
-Night one of a materials science adventure. Your lander can keep the cabin warm or run the radio. Investigate an abandoned survey station and make an insulating panel that lets you do both.
+Twenty years ago, a survey crew drilled into a frozen moon in search of an ocean. They vanished at the seventh borehole. Investigate the equipment they left behind and invent materials to follow their trail.
+
+## Night one · Under the Ice
+
+Your damaged lander can keep the cabin warm or run the radio. Study a tile from the abandoned station and make an insulating panel that lets you do both.
 
 ## Play
 
