@@ -6,6 +6,33 @@ function bench() {
   return { ...mission.start(), place: 'bench' };
 }
 
+test('switching specimens keeps the active tool and any kiln edits', () => {
+  for (const tool of ['scope', 'heat', 'kiln']) {
+    const s = bench();
+    mission.fire(s);
+    mission.useTool(s, tool);
+    if (tool === 'kiln') s.draft.temperature = 820;
+    for (const id of ['solid', 'found', 0]) {
+      mission.selectSample(s, id);
+      assert.equal(s.selected, id);
+      assert.equal(s.tool, tool);
+      if (tool === 'kiln') assert.equal(s.draft.temperature, 820);
+    }
+    assert.equal(s.batches[0].tested, tool === 'heat');
+  }
+});
+
+test('selecting an untested batch in Heat test runs the test immediately', () => {
+  const s = bench();
+  s.draft = { carbonate: 0.8, temperature: 800, hold: 5 };
+  mission.fire(s);
+  mission.selectSample(s, 'solid');
+  mission.useTool(s, 'heat');
+  assert.equal(s.batches[0].tested, false);
+  mission.selectSample(s, 0);
+  assert.ok(mission.canFit(s));
+});
+
 test('the recovered fragment, failed trials and untested batches cannot repair the cabin', () => {
   const s = bench();
   mission.useTool(s, 'heat');

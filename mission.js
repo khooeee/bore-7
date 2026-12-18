@@ -44,6 +44,14 @@ const Mission = ((glass) => {
     }
   }
 
+  function selectSample(state, id) {
+    state.selected = id;
+    if (Number.isInteger(id) && state.tool !== 'kiln') {
+      state.draft = { ...state.batches[id].recipe };
+    }
+    useTool(state, state.tool);
+  }
+
   function fire(state) {
     if (!glass.valid(state.draft)) return;
     state.selected = state.batches.push({ recipe: { ...state.draft }, tested: false }) - 1;
@@ -64,7 +72,7 @@ const Mission = ((glass) => {
     return true;
   }
 
-  return { start, restore, specimen, canFit, useTool, fire, install, listen, frequency };
+  return { start, restore, specimen, canFit, useTool, selectSample, fire, install, listen, frequency };
 })(typeof module === 'undefined' ? Glass : require('./glass.js'));
 
 if (typeof module !== 'undefined') module.exports = Mission;
