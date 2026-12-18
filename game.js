@@ -165,9 +165,7 @@
         focus = '.sample[aria-pressed=true]';
         break;
       case 'sample':
-        state.selected = Number.isInteger(Number(id)) ? Number(id) : id;
-        if (Number.isInteger(state.selected)) state.draft = { ...state.batches[state.selected].recipe };
-        state.tool = 'scope';
+        Mission.selectSample(state, Number.isInteger(Number(id)) ? Number(id) : id);
         focus = '.sample[aria-pressed=true]';
         break;
       case 'zoom':
