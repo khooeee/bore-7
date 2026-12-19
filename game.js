@@ -1,5 +1,6 @@
 (() => {
   const scene = document.getElementById('scene');
+  const bindReadings = Readout.bind(scene);
   const journal = document.querySelector('dialog');
   const notice = document.querySelector('#notice');
   const key = 'under-the-ice.night-one.v1';
@@ -41,6 +42,7 @@
       <button data-action="journal" aria-label="Journal">${icon('journal')}<span>Journal</span></button>
     </header>${content}`;
     draw();
+    bindReadings();
     if (focus) {
       const next = scene.querySelector(focus) || scene;
       next.focus({ preventScroll: true });
