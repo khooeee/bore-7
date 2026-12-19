@@ -6,6 +6,26 @@ function bench() {
   return { ...mission.start(), place: 'bench' };
 }
 
+test('a new game opens with the farewell and saves resume on either prologue page', () => {
+  assert.equal(mission.start().place, 'memory');
+  for (const place of ['memory', 'descent']) {
+    const saved = { ...mission.start(), place, muted: true };
+    const loaded = mission.restore(JSON.parse(JSON.stringify(saved)));
+    assert.ok(mission.inPrologue(loaded));
+    assert.deepEqual(loaded, saved);
+  }
+});
+
+test('existing field and lab saves bypass the prologue', () => {
+  for (const place of ['field', 'bench']) {
+    const saved = { ...mission.start(), place };
+    if (place === 'bench') mission.fire(saved);
+    const loaded = mission.restore(JSON.parse(JSON.stringify(saved)));
+    assert.equal(mission.inPrologue(loaded), false);
+    assert.deepEqual(loaded, saved);
+  }
+});
+
 test('switching specimens keeps the active tool and any kiln edits', () => {
   for (const tool of ['scope', 'heat', 'kiln']) {
     const s = bench();
@@ -85,6 +105,7 @@ test('restore rejects dangling references, altered recipes and unearned endings'
   for (const broken of [
     null, {}, { ...s, selected: -1 }, { ...s, selected: '0' }, { ...s, batches: [] },
     { ...s, draft: { ...s.draft, hold: 2.1 } }, { ...s, draft: { ...s.draft, temperature: 2000 } },
-    { ...s, batches: [null] }, { ...s, installed: 0, place: 'signal' }, { ...s, place: 'radio' }
+    { ...s, batches: [null] }, { ...s, installed: 0, place: 'signal' }, { ...s, place: 'radio' },
+    { ...s, place: 'descent' }
   ]) assert.deepEqual(mission.restore(broken), mission.start());
 });

@@ -2,11 +2,11 @@
 const Mission = ((glass) => {
   const startingMix = { carbonate: 0.5, temperature: 760, hold: 5 };
   const tools = ['scope', 'heat', 'kiln'];
-  const places = ['field', 'bench', 'radio', 'signal'];
+  const places = ['memory', 'descent', 'field', 'bench', 'radio', 'signal'];
 
   function start() {
     return {
-      place: 'field', tool: 'scope', selected: /** @type {string | number} */ ('found'),
+      place: 'memory', tool: 'scope', selected: /** @type {string | number} */ ('found'),
       draft: { ...startingMix },
       batches: [], installed: null, compared: false, heard: false, muted: false
     };
@@ -18,10 +18,15 @@ const Mission = ((glass) => {
         || !Array.isArray(data.batches) || !glass.valid(data.draft)
         || !data.batches.every(item => glass.valid(item?.recipe) && typeof item.tested === 'boolean')
         || (!['solid', 'found'].includes(data.selected) && !batch(data.selected))) return start();
+    if (inPrologue(data) && (data.batches.length || data.installed !== null)) return start();
     if (data.installed !== null) {
       if (!batch(data.installed) || !canFit(data, data.installed)) return start();
     } else if (data.place === 'radio' || data.place === 'signal' || data.heard) return start();
     return data;
+  }
+
+  function inPrologue(state) {
+    return state.place === 'memory' || state.place === 'descent';
   }
 
   function specimen(state, id = state.selected) {
@@ -72,7 +77,7 @@ const Mission = ((glass) => {
     return true;
   }
 
-  return { start, restore, specimen, canFit, useTool, selectSample, fire, install, listen, frequency };
+  return { start, restore, inPrologue, specimen, canFit, useTool, selectSample, fire, install, listen, frequency };
 })(typeof module === 'undefined' ? Glass : require('./glass.js'));
 
 if (typeof module !== 'undefined') module.exports = Mission;

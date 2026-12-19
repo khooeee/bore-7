@@ -21,6 +21,7 @@ Use a separate worktree and branch from the latest default branch for each indep
 | Progression, specimen selection, batch history, save validation | `mission.js` |
 | Kiln, material properties, panel limits, feedback | `glass.js` |
 | Workbench, specimen drawings, reading tooltips | `bench.js`, `microscope.js`, `readout.js` |
+| Graphic novel prologue | `prologue.js`, `prologue.css`, `art/` |
 | Field, receiver, ending, journal and batch comparison | `story.js` |
 | Base styles and field | `game.css` |
 | Workbench layout and microscope | `workbench.css` |
