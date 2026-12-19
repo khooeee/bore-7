@@ -21,3 +21,11 @@ test('the reference tile and solid glass get different readings and explanations
   assert.match(solid, /0\.0% pores/);
   assert.match(solid, /no gas pockets/);
 });
+
+test('both tooltips explain the insulation benefit and the strength tradeoff', () => {
+  for (const sample of [glass.solid, glass.found]) {
+    const html = readout.render(sample);
+    assert.match(html, /id="density-tip">.*Lower density.*conduct heat.*clamps can crush/);
+    assert.match(html, /id="porosity-tip">.*Higher porosity.*insulation.*weaken the walls/);
+  }
+});
