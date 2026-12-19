@@ -14,14 +14,17 @@ const Readout = (() => {
     const { density, porosity } = sample;
     const pores = porePercent(sample);
     const solid = (100 - Number(pores)).toFixed(1);
-    const mass = `One cubic metre of this material (a cube one metre on each side) has a mass of about ${density} kg.`;
+    const mass = `One cubic metre of this material has a mass of about ${density} kg. `
+      + 'Lower density helps insulation by leaving less glass to conduct heat. Go too low and the clamps can crush the tile.';
     const volume = porosity === 0
-      ? 'This sample is solid glass throughout. It has no gas pockets.'
-      : `Gas pockets take up ${pores}% of the sample’s volume. The remaining ${solid}% is solid glass.`;
+      ? 'This sample is solid glass. It has no gas pockets.'
+      : `Gas pockets fill ${pores}% of the volume. The remaining ${solid}% is solid glass.`;
+    const insulation = 'Higher porosity usually improves insulation because trapped gas slows heat flow. '
+      + 'Too much porosity can weaken the walls between pores.';
     return `<div class="readout">
       ${reading('density-tip', `${density} kg/m³`, 'Bulk density', mass)}
       <i aria-hidden="true"></i>
-      ${reading('porosity-tip', `${pores}% pores`, 'Porosity', volume)}
+      ${reading('porosity-tip', `${pores}% pores`, 'Porosity', `${volume} ${insulation}`)}
     </div>`;
   }
 
