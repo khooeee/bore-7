@@ -137,7 +137,7 @@
         journal.close();
         return;
       case 'restart':
-        if (!confirm('Restart night one? This clears your saved batches.')) return;
+        if (!confirm('Restart game? This clears all progress and saved batches.')) return;
         journal.close();
         state = { ...Mission.start(), muted: state.muted };
         landmark = 'start';

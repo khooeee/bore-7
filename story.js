@@ -125,7 +125,7 @@ const Story = (() => {
           <p>These are simulations. The pore images, gas retention and strength estimates illustrate trends for this powder. See the game README for the studies and assumptions.</p>
         </details>`}
       <footer>${saved ? 'Saved on this device' : 'Playing without local storage'}
-        <button data-action="restart">Restart night</button></footer>`;
+        <button data-action="restart">Restart game</button></footer>`;
   }
   return { field, radio, reception, log, comparison };
 })();
