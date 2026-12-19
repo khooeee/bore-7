@@ -1,6 +1,6 @@
 # Bore 7
 
-Twenty years ago, your mother’s survey crew drilled into a frozen moon in search of an ocean. They vanished at the seventh borehole. You’ve come for her survey logs. Investigate the equipment they left behind and invent materials to follow their trail.
+You were eight when your father’s survey crew drilled into a frozen moon in search of an ocean. They vanished at the seventh borehole. Twenty years later, you’ve come to find his survey logs. Investigate the equipment they left behind and invent materials to follow their trail.
 
 ## Night one · Under the Ice
 

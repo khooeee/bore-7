@@ -1,7 +1,7 @@
 const Story = (() => {
   const entries = {
     start: ['Bore 7',
-      'I’m alive. My lander crashed just below the station where Mom’s crew vanished twenty years ago.',
+      'I’m alive. My lander crashed just below the station where Dad’s crew vanished twenty years ago.',
       'The heater needs every watt. I’ll have to find better insulation before I can turn the radio back on.'],
     ship: ['The lander',
       'Ice tore through the outer insulation. With a temporary patch, the heater draws every watt I have.',
@@ -60,7 +60,7 @@ const Story = (() => {
     </section>`;
     const ending = `<span class="kicker">Bore 7 &nbsp; / &nbsp; 462 kHz</span>
       <h1>Under the ice.</h1>
-      <p>The same four pulses repeat. Then numbers I knew by heart at eight. The call sign of Mom’s survey crew.</p>
+      <p>The same four pulses repeat. Then numbers I knew by heart at eight. The call sign of Dad’s survey crew.</p>
       <p>The station relays the signal from a cable 680 metres below the ice.</p>
       <p>Its timestamp is three minutes old.</p>
       <div class="kicker">End of night one</div>`;
