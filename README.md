@@ -1,6 +1,6 @@
 # Bore 7
 
-Twenty years ago, a survey crew drilled into a frozen moon in search of an ocean. They vanished at the seventh borehole. Investigate the equipment they left behind and invent materials to follow their trail.
+Twenty years ago, your mother’s survey crew drilled into a frozen moon in search of an ocean. They vanished at the seventh borehole. You’ve come for her survey logs. Investigate the equipment they left behind and invent materials to follow their trail.
 
 ## Night one · Under the Ice
 
@@ -10,6 +10,7 @@ Your damaged lander can keep the cabin warm or run the radio. Study a tile from 
 
 Open [index.html](index.html) in a modern browser. The game runs offline without a build step or dependencies. Use the mouse, touch, or Tab and Enter. Arrow keys adjust a focused slider. Sound is optional.
 
+- **Prologue** — A new game opens with two pages of illustrated panels. Choose **Turn page**, then **Open my eyes** to enter the field, or **Skip intro** on either page. Saved games resume where you left off.
 - **Field** — Inspect the wreck, the antenna and the damaged wall. Take a tile back to the lab.
 - **Microscope** — Select a specimen, then click the lens to change magnification. Compare the density and the fraction of the volume occupied by pores.
 - **Heat test** — Compare heat flow through equal panels and see whether a second specimen survives clamping.
@@ -43,4 +44,4 @@ For work on the game, start with the [project guide](AGENTS.md). It links to the
 
 Run `node --test` here to check the material model and mission progression. The tests cover the full control grid. There is no build step. For an optional static check with TypeScript installed, run `tsc --allowJs --checkJs --strict false --noEmit --target es2022 --lib es2022,dom,dom.iterable *.js browser.d.ts`.
 
-Created with Codex (GPT-6) and the built-in image generator. See [art notes](art/README.md) for the illustration prompts. The microscope, signal display and sounds are generated in the browser.
+Created with Codex (GPT-6) and the built-in image generator. See [art notes](art/README.md) for the illustration prompts, prologue artwork and font licenses. The microscope, signal display and sounds are generated in the browser.

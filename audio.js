@@ -39,6 +39,14 @@ const Sound = (() => {
         [0.1, 0.35, 0.6].forEach(t => note(660, 0.3, 0.25, t + offset));
         note(440, 0.85, 0.3, 0.85 + offset);
       }
+    } else if (action === 'descend') {
+      note(74, 2.3, 0.18);
+      note(0, 1.8, 0.05);
+      note(51, 1.1, 0.24, 0.55);
+      note(0, 0.48, 0.14, 0.55);
+    } else if (action === 'wake') {
+      note(0, 1.8, 0.04);
+      note(920, 2.2, 0.025);
     } else if (action === 'fire') {
       note(0, 0.8, 0.08);
       note(90, 1, 0.3);

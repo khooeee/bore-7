@@ -1,6 +1,15 @@
 # Night one artwork
 
-The built-in image generator produced the illustrations from an original workbench mockup. The scene backgrounds and transparent specimen sheet were exported as WebP. The game draws all controls separately.
+The built-in image generator produced the original scene backgrounds and transparent specimen sheet from a workbench mockup. The game draws all controls separately.
+
+## Graphic novel prologue
+
+Six WebP panels use heavy ink shadows, warm highlights and a halftone print texture. The figures and lander were drawn as vector paths and textured for export. The survey station reworks the field painting before the crash, with lights in the windows, intact siding and two surveyors. Keep faces and the point of impact near the middle so the panels can crop on narrow screens. The lettering is live text, not part of the art.
+
+- Twenty years ago: [farewell](farewell.webp), [survey](survey.webp), [silence](silence.webp).
+- Twenty years later: [descent](descent.webp), [ridge](ridge.webp), [impact](impact.webp).
+
+The Latin web fonts are bundled for offline play under the SIL Open Font License 1.1: [Bangers](type/bangers.txt) by the Bangers Project Authors and [Kalam Bold](type/kalam.txt) by Indian Type Foundry, via Google Fonts.
 
 ## Workbench concept
 

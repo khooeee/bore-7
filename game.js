@@ -24,8 +24,11 @@
     if (canvas) drawSection(canvas, Mission.specimen(state), zoom);
   }
 
-  function render(focus) {
+  function screen() {
     const place = state.place;
+    const soundButton = `<button data-action="sound" title="Turn sound ${state.muted ? 'on' : 'off'}"
+      aria-label="Sound" aria-pressed="${!state.muted}">${icon(state.muted ? 'mute' : 'sound')}</button>`;
+    if (Mission.inPrologue(state)) return prologue(place, soundButton);
     const objective = {
       field: 'Find insulation',
       bench: state.installed === null ? 'Insulate the shelter' : 'Shelter insulated',
@@ -34,13 +37,16 @@
     }[place];
     const content = place === 'field' ? Story.field(landmark)
       : place === 'bench' ? Bench.render(state, zoom) : Story.radio(state, tuning);
-    scene.className = place;
-    scene.innerHTML = `<header>
+    return `<header>
       <div class="objective"><i></i>${objective}</div>
-      <button data-action="sound" title="Turn sound ${state.muted ? 'on' : 'off'}"
-        aria-label="Sound" aria-pressed="${!state.muted}">${icon(state.muted ? 'mute' : 'sound')}</button>
+      ${soundButton}
       <button data-action="journal" aria-label="Journal">${icon('journal')}<span>Journal</span></button>
     </header>${content}`;
+  }
+
+  function render(focus) {
+    scene.className = Mission.inPrologue(state) ? 'prologue' : state.place;
+    scene.innerHTML = screen();
     draw();
     bindReadings();
     if (focus) {
@@ -143,6 +149,16 @@
         landmark = 'start';
         tuning = 430;
         zoom = 1;
+        focus = 'h1';
+        break;
+      case 'previous':
+      case 'descend':
+        state.place = action === 'previous' ? 'memory' : 'descent';
+        focus = 'h1';
+        break;
+      case 'skip':
+      case 'wake':
+        state.place = 'field';
         focus = '.opening button';
         break;
       case 'ship':

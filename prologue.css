@@ -1,0 +1,176 @@
+@font-face {
+  font-family: Bangers;
+  src: url(art/type/bangers.woff2) format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: Kalam;
+  src: url(art/type/kalam-bold.woff2) format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+#scene.prologue {
+  --paper: #fff1cb;
+  --saffron: #ffbd48;
+  --black: #080f1b;
+  color: var(--paper);
+  background: radial-gradient(#c4ecff0b 1px, transparent 1.2px) 0 0 / 5px 5px,
+    linear-gradient(135deg, #172d3e, var(--black) 52%, #261d25);
+}
+.comic {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  width: min(94%, max(50rem, 154dvh), 96rem);
+  height: min(100%, 72vw, 64rem);
+  min-height: 34rem;
+  flex: none;
+}
+.comic header, .turn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: clamp(.65rem, 2dvh, 1.5rem) 0;
+}
+.comic h1 {
+  display: flex;
+  align-items: center;
+  margin: 0 auto 0 0;
+  font: clamp(2.5rem, 6.6dvh, 4rem)/1 Bangers, Impact, sans-serif;
+  letter-spacing: .025em;
+  text-shadow: .045em .06em var(--black);
+  outline: none;
+}
+.comic em { color: var(--saffron); margin-left: .12em; font-style: normal; }
+.comic h1 span {
+  font-size: .5em;
+  margin-left: .9em;
+  padding-left: .9em;
+  border-left: 2px solid #fff1cb61;
+  letter-spacing: .06em;
+}
+.comic button { min-height: 44px; }
+.comic header button, .comic .back {
+  font: 600 .92rem system-ui, sans-serif;
+  box-shadow: none;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+.comic header button:hover, .comic .back:hover { color: var(--saffron); }
+.comic header button[data-action=sound] { width: 44px; border: 1px solid #fff1cb66; }
+.comic header svg { color: inherit; }
+.turn .kicker { margin-right: auto; }
+.back svg { transform: rotate(180deg); }
+.next {
+  background: var(--saffron);
+  color: var(--black);
+  font: 1.35rem/1 Bangers, Impact, sans-serif;
+  letter-spacing: .06em;
+  padding: .35em 1.1em;
+  border: 2px solid var(--black);
+  box-shadow: .12em .12em var(--paper);
+  transform: skew(-5deg);
+}
+.comic article { flex: 1; display: flex; }
+.frames {
+  display: grid;
+  width: 100%;
+  gap: clamp(10px, 1.4dvh, 20px);
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 42fr 58fr;
+  font: 700 clamp(17px, min(1.72vw, 2.8dvh), 29px)/1.22 Kalam, Georgia, serif;
+  color: var(--black);
+}
+.descent { grid-template-columns: 47fr 53fr; grid-template-rows: 47fr 53fr; }
+.frame {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: .65em;
+  background: var(--black);
+  border: .14em solid var(--paper);
+  box-shadow: 0 0 0 2px var(--black), 4px 5px var(--black);
+  animation: reveal .35s ease-out backwards;
+}
+.frame:nth-child(2) { animation-delay: .14s; }
+.frame:nth-child(3) { animation-delay: .28s; }
+.frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  object-fit: cover;
+}
+.farewell { grid-row: span 2; }
+.flight { grid-column: span 2; }
+.farewell img { object-position: 46% 46%; }
+.survey img { object-position: 54% 68%; }
+.silence img { object-position: 68% 46%; }
+.frame p {
+  width: fit-content;
+  max-width: min(92%, 17em);
+  padding: .34em .65em .24em;
+  background: var(--paper);
+  border: .11em solid var(--black);
+  box-shadow: .12em .14em var(--black);
+  text-wrap: balance;
+}
+.frame .balloon {
+  align-self: end;
+  position: relative;
+  margin-top: auto;
+  max-width: min(94%, 16em);
+  padding: .85em 1.5em;
+  text-align: center;
+  background: #fff9e6;
+  border-radius: 45% / 40%;
+  transform: rotate(-3deg);
+}
+.balloon::before {
+  content: '';
+  position: absolute;
+  left: 31%;
+  bottom: 96%;
+  width: 1.1em;
+  height: 1.3em;
+  background: #fff9e6;
+  clip-path: polygon(0 0, 100% 100%, 37% 100%);
+}
+.frame .afterthought { margin-top: auto; align-self: end; background: var(--saffron); }
+.flight p { max-width: min(31%, 19em); }
+.impact b {
+  position: absolute;
+  top: 50%;
+  left: 49%;
+  transform: translate(-50%, -50%) rotate(-13deg);
+  font: 400 clamp(3rem, 10dvh, 7rem)/1 Bangers, Impact, sans-serif;
+  color: #ff5027;
+  -webkit-text-stroke: .095em var(--black);
+  paint-order: stroke fill;
+  text-shadow: .04em .06em var(--black), .07em .09em var(--paper);
+}
+@media (max-width: 760px), (max-aspect-ratio: 11/10) {
+  .comic { width: min(94%, 39rem); height: auto; min-height: auto; }
+  .comic article { flex: none; }
+  .comic header, .turn { gap: .55rem; padding-block: .7rem; }
+  .comic h1 { font-size: 2rem; display: block; }
+  .comic h1 span { display: block; border: 0; margin: .18em 0 0; padding: 0; }
+  .comic .kicker { font-size: .68rem; letter-spacing: .08em; }
+  .comic .next { font-size: 1.15rem; padding-inline: .8em; }
+  .frames { display: flex; flex-direction: column; font-size: clamp(16px, 3.9vw, 22px); }
+  .frame { width: 100%; aspect-ratio: 1.85; padding: .5em; min-height: 11em; }
+  .farewell { aspect-ratio: 1.12; min-height: 20em; }
+  .flight, .impact { aspect-ratio: 1.55; min-height: 13em; }
+  .frame p { max-width: 90%; }
+  .frame .balloon { max-width: min(95%, 15em); padding: .65em 1.2em; }
+  .flight img { object-position: 60% center; }
+  .impact b { font-size: 3.15em; }
+}
+@media (max-width: 460px) {
+  .back + .kicker { display: none; }
+  .back { margin-right: auto; }
+}
