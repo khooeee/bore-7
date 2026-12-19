@@ -37,9 +37,11 @@ Dad studied sound. At the seventh borehole, he lowered a microphone into the oce
 
 Over the following weeks, Dad played it recordings of rain, birdsong and his eight-year-old son laughing. The being beneath the ice learned what those sounds meant to him. It learned the crew’s call sign, too.
 
-Then its calls grew urgent. Dad thought they were making progress. He didn’t understand the warning until the fault beneath the station slipped. Tidal stress from the moon’s orbit had built up in the ice. The quake knocked out the reactor and the long-range transmitter. The station went cold.
+Neither Dad nor the being saw the first icequake coming. Tidal stress had built up in the ice as the moon orbited its planet. When the fault beneath the station slipped, the reactor and the long-range transmitter failed within seconds. By the time the being felt Dad’s fear, the lights were already out.
 
-Dad was the last survivor. Before he died of hypothermia a few days later, he sent one last message down the borehole for his son. The being kept it for twenty years. The signal on Night one is its attempt to reach the son through the surviving local relay.
+As the station went cold, the being stayed connected to Dad’s mind. It felt his desperation as he tried to restore the heat, then his grief as he outlived the rest of the crew. He sent one last message down the borehole for his son. A few days after the quake, Dad died of hypothermia. The being felt him go.
+
+It kept Dad’s message for twenty years. The four pulses and the crew’s call sign on Night one are its attempt to reach his son through the surviving local relay.
 
 ### First contact
 
@@ -74,14 +76,22 @@ Play this as a graphic novel in the style of the prologue. Let the player linger
 
 Now let the son hear the message Dad actually left:
 
-> “I told you I’d let you hear the ocean. Listen carefully, sweetheart. It’s listening to you, too.”
+> “I told you I’d let you hear the ocean. Listen closely, son. It’s listening to you, too.”
 
 The recording ends. With the receiver switched off, the son feels the moment of homecoming again, this time from the other side of the door. He feels Dad’s longing to see his boy grow up, then the kindness of another mind that understood it. He realises who gave him those years.
 
 The being is extraordinarily intelligent. Its telepathy works at close range, through the ice. It can share memories and construct a lifetime of experience, but it can’t use thought to alter physical reality. It couldn’t keep Dad warm or bring him back. The son gets to keep the memories.
 
-### The warning returns
+### What the being learned in twenty years
 
-The son hears the urgent pattern from just before the quake. This time he understands. He needs to repair the lander and escape. The next quake will destroy Bore 7, their only link. Does he leave as soon as he can, or stay long enough to build a self-powered communications buoy that can survive beneath the ice?
+After the dream, the son feels a faint tremor through the being’s mind. It shares a memory of the same vibration just before Dad’s station went dark. Then it shows him what it spent the next twenty years doing: listening to the ice, tracking changes in pressure and learning which vibrations came before the fault slipped.
+
+Now it recognises those changes beneath the lander. It sends the son an image of his ship lifting clear just as the ice splits below it.
+
+> Twenty years listening to the ice. All so it could tell me what it couldn’t tell Dad.
+>
+> Get out.
+
+The son needs to repair the lander and escape. The next quake will destroy Bore 7, their only way to stay in touch once he’s out of telepathic range. Does he leave as soon as he can, or stay long enough to build a self-powered communications buoy that can survive beneath the ice?
 
 Give the player time to decide and experiment. The stakes come from knowing who’s on the other end of the line, not a countdown.
