@@ -6,30 +6,30 @@ This guide contains spoilers. The question drives the whole game. Reveal the cre
 
 A new game or **Restart game** opens a two-page graphic novel. The player can skip either page. Saved progress resumes on the saved page or in the game, so the crash site also establishes the family connection.
 
-- **Twenty years ago** — The player was eight when Mom left to look for an ocean under the ice. She promised the player the first listen if the crew found it. Six boreholes, six calls home. After the seventh, the player heard only static.
-- **Twenty years later** — The crew is still missing. The player flies to Bore 7 for Mom’s survey logs. The lander’s left skid catches an ice ridge and the player blacks out.
+- **Twenty years ago** — Dad says goodbye to his eight-year-old son. He promises, “If we find the ocean, you’ll be the first to hear it.” Six boreholes, six calls home. After the seventh, the boy hears only static.
+- **Twenty years later** — Nobody has found Dad or his crew. His son, now twenty-eight, flies to Bore 7 to find Dad’s survey logs. The lander’s left skid catches an ice ridge and the player blacks out.
 
 ## Night one · Under the Ice
 
 | Moment | What the player can learn |
 | --- | --- |
-| Crash site | The player wakes below the station where Mom’s crew disappeared. The damaged lander needs all available power for heat, leaving the radio off. |
+| Crash site | The player wakes below the station where Dad’s crew disappeared. The damaged lander needs all available power for heat, leaving the radio off. |
 | Antenna | Six holes are capped. A cable runs from the antenna into the seventh borehole. The plate reads “Bore 7 · Ice survey”. |
 | Torn wall | One lightweight tile fragment remains usable. It is mostly the same glass as the lander's broken windows. The fragment is a reference. The player needs to make enough insulation for the patch. |
 | Lab | A successful **Heat test** means the player's batch meets both shelter requirements. **Fit panels** restores power to the receiver. The investigation continues. |
-| Receiver | Tune to **462 kHz** and choose **Listen**. Three short pulses and one long pulse repeat, followed by the call sign the player knew by heart at eight. It belongs to Mom’s survey crew. The station relays the signal from a cable 680 metres below the ice. Its timestamp is three minutes old. |
+| Receiver | Tune to **462 kHz** and choose **Listen**. Three short pulses and one long pulse repeat, followed by the call sign the player knew by heart at eight. It belongs to Dad’s survey crew. The station relays the signal from a cable 680 metres below the ice. Its timestamp is three minutes old. |
 
 **End of night one** appears after listening. The player can return to the lab. This is the end of the currently playable story.
 
 ## What the player still doesn’t know at the end of Night one
 
-Who or what sent the signal? What happened to the crew? Did they find an ocean? The recent timestamp and call sign alone cannot answer those questions. The player has not recovered the logs or heard Mom’s voice.
+Who or what sent the signal? What happened to the crew? Did they find an ocean? The recent timestamp and call sign alone cannot answer those questions. The player has not recovered the logs or heard Dad’s voice on the receiver.
 
 When extending the story, distinguish optional discoveries from events every player experienced. For example, a player can reach the lab without inspecting the antenna. Introduce any essential clue again where it matters. Record new evidence here when it becomes playable, keeping theories separate from established events.
 
 ## Planned story · The life you never had
 
-**Not yet playable.** In this version, the missing scientist is Dad and the player is his son. The current game still says Mom. When we build this arc, change the farewell illustration, captions and Night one references together. Keep the promise: “If we find the ocean, you’ll be the first to hear it.”
+**Not yet playable.** The following chapters build on Dad’s promise in the prologue.
 
 ### What happened to Dad
 

@@ -164,7 +164,8 @@
   .frames { display: flex; flex-direction: column; font-size: clamp(16px, 3.9vw, 22px); }
   .frame { width: 100%; aspect-ratio: 1.85; padding: .5em; min-height: 11em; }
   .farewell { aspect-ratio: 1.12; min-height: 20em; }
-  .flight, .impact { aspect-ratio: 1.55; min-height: 13em; }
+  .flight { aspect-ratio: 1.55; min-height: 19em; }
+  .impact { aspect-ratio: 1.55; min-height: 13em; }
   .frame p { max-width: 90%; }
   .frame .balloon { max-width: min(95%, 15em); padding: .65em 1.2em; }
   .flight img { object-position: 60% center; }
