@@ -14,7 +14,7 @@ Open [index.html](index.html) in a modern browser. The game runs offline without
 - **Microscope** — Select a specimen, then click the lens to change magnification. Compare the density and the fraction of the volume occupied by pores.
 - **Heat test** — Compare heat flow through equal panels and see whether a second specimen survives clamping.
 - **Kiln** — Adjust the mix and firing schedule. Try changing one setting per experiment.
-- **Journal** — Compare two tested batches or select any past batch to study it and reuse its settings. The journal also explains the experiments and lets you restart.
+- **Journal** — Compare two tested batches or select any past batch to study it and reuse its settings. The journal also explains the experiments. Choose **Restart game** and confirm to clear all progress and saved batches.
 
 Progress stays in this browser when local storage is available. Some browsers restrict storage for local files. The journal shows whether the save worked.
 
