@@ -16,6 +16,7 @@ Use a separate worktree and branch from the latest default branch for each indep
 
 | Area | Files |
 | --- | --- |
+| Planned chapters beyond Night one (spoilers) | [Story](docs/story.md#planned-story-beyond-night-one), [puzzles and hints](docs/puzzles.md), [experiment models and sources](docs/specimens.md) |
 | Offline entry point and script order | `index.html` |
 | Scene rendering, input, focus, saving | `game.js` |
 | Progression, specimen selection, batch history, save validation | `mission.js` |

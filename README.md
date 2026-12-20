@@ -40,7 +40,7 @@ These curves demonstrate the tradeoff between insulation and load capacity. The 
 
 ## Checks and credits
 
-For work on the game, start with the [project guide](AGENTS.md). It links to the design principles, story continuity (spoilers) and code map.
+For work on the game, start with the [project guide](AGENTS.md). It links to the design principles, story continuity and code map. The [puzzles](docs/puzzles.md) and [experiment notes](docs/specimens.md) beyond Night one contain spoilers and describe planned chapters only.
 
 Run `node --test` here to check the material model and mission progression. The tests cover the full control grid. There is no build step. For an optional static check with TypeScript installed, run `tsc --allowJs --checkJs --strict false --noEmit --target es2022 --lib es2022,dom,dom.iterable *.js browser.d.ts`.
 
