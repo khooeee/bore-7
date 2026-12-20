@@ -21,26 +21,11 @@ Progress stays in this browser when local storage is available. Some browsers re
 
 ## What the game models
 
-The panel dimensions and power limits belong to the story. The heater and radio share 200 W after other loads. The radio needs 80 W. The clamps apply 0.8 MPa. To repair the shelter you must test your own batch and satisfy both constraints. Several firing schedules work.
-
-The heat test uses steady conduction through a uniform slab. For thermal conductivity `k` in W/(m·K), the loss is `k × 2 m² × 40 K / 0.04 m`. The game rounds conductivity to 0.001 W/(m·K) before calculating watts so the readings agree. It ignores joints, surface resistances, warm-up and variation in conductivity with temperature.
-
-Heating limestone with finely ground soda-lime glass can release CO₂ while the grains fuse. Gas expands the soft glass. The timing matters because gas can escape before sealing, and prolonged heating can let bubbles merge. This behavior and the order of magnitude of the reference density and crushing strength follow the University of Utah report [Foam Glass Insulation From Waste Glass, section VI](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=910170WM.TXT). [König and colleagues](https://vbn.aau.dk/en/publications/influence-of-the-glass-calcium-carbonate-mixtures-characteristics/) studied the effects of preparation, concentration, temperature and time in a different glass.
-
-The recovered tile is a fictional example at 160 kg/m³ and 0.047 W/(m·K). These values fall within the experimental ranges for [low-density closed-pore samples](https://www.sciencedirect.com/science/article/abs/pii/S0022309316305791). The specific pair is simulated.
-
-## Where the estimates begin
-
-The kiln estimates an upper gas volume from the carbonate dose using the ideal gas law at 1 bar. An illustrative temperature and time curve sets how much is retained. Excess gas or heat causes coarsening and collapse. The model uses a nominal solid density of 2,500 kg/m³. For solid volume fraction `s` and a damage factor `d` between 0 and 1, the game estimates
-
-- conductivity in W/(m·K) as `0.020 + 0.98 × s^1.3 + 0.025 × d`
-- crushing strength in MPa as `55 × s^1.5 × (1 − 0.88 × d)`
-
-These curves demonstrate the tradeoff between insulation and load capacity. The kinetic constants, strength, heat transfer through the foam and pore sizes are teaching estimates. The microscope draws a schematic section. The game skips milling, thermal gradients, annealing, manufacturing scale and the energy cost of the kiln. Real powders require independent process measurements and testing.
+The [foam glass appendix](STORY.md#foam-glass) explains the playable kiln, heat loss and clamping tests, with sources and limits. The full [story and puzzle book](STORY.md) contains spoilers for both endings. Chapters after Night one are planned.
 
 ## Checks and credits
 
-For work on the game, start with the [project guide](AGENTS.md). It links to the design principles, story continuity and code map. The [puzzles](docs/puzzles.md) and [experiment notes](docs/specimens.md) beyond Night one contain spoilers and describe planned chapters only.
+For work on the game, start with the [project guide](AGENTS.md).
 
 Run `node --test` here to check the material model and mission progression. The tests cover the full control grid. There is no build step. For an optional static check with TypeScript installed, run `tsc --allowJs --checkJs --strict false --noEmit --target es2022 --lib es2022,dom,dom.iterable *.js browser.d.ts`.
 
