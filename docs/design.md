@@ -17,7 +17,7 @@ For a new experiment, identify the observation, adjustable variables, visible st
 
 ## Scientific standard
 
-Keep real units, plausible magnitudes and the physical causes of success and failure. Ground new properties and trends in published measurements for comparable materials and conditions. Record sources, assumptions and limits alongside the [model notes](../README.md#what-the-game-models). Distinguish measured values, teaching estimates and fictional mission constraints. Compress waiting time and use schematic views where they help players see the mechanism.
+Keep real units, plausible magnitudes and the physical causes of success and failure. Ground new properties and trends in published measurements for comparable materials and conditions. Record sources, assumptions and limits alongside the [experiment models](../STORY.md#appendix). Distinguish measured values, teaching estimates and fictional mission constraints. Compress waiting time and use schematic views where they help players see the mechanism.
 
 ## At the bench
 

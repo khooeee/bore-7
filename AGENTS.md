@@ -6,9 +6,8 @@ Bore 7 teaches players to invent useful materials by investigating what happened
 
 Read the [design principles](docs/design.md) and the notes for the area you are changing.
 
-- For a chapter, clue or objective, check [story continuity](docs/story.md) for the playable ending, what the player knows and what remains open.
-- For experiments, read the [model, sources and assumptions](README.md#what-the-game-models). The [play guide](README.md#play) uses the names players see.
-- For visuals, see the [art references and prompts](art/README.md).
+- For chapters and experiments, read [Bore 7](STORY.md). The [appendix](STORY.md#appendix) covers continuity, playable progress, models and sources.
+- The [play guide](README.md#play) uses the names players see. For visuals, see the [art references and prompts](art/README.md).
 
 Use a separate worktree and branch from the latest default branch for each independent task. Leave other sessions' worktrees and branches alone. Check open pull requests for overlap before changing shared areas such as progression or saves. If your work depends on another session's change, link its pull request and describe the dependency in yours.
 
